@@ -24,9 +24,11 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Installer Gradle
+            - name: Installer Gradle
         uses: gradle/actions/setup-gradle@v4
-
+        with:
+          gradle-version: '8.8'
+        
       - name: Compiler le mod
         run: gradle build
 
